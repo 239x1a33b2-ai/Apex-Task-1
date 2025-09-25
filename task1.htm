@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basics of Web Development</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e3f2fd, #e8f5e9);
+      margin: 0;
+      padding: 0;
+      color: #2e3d49;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: #1976d2;
+      color: white;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0px 6px 20px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1565c0;
+      margin-bottom: 0.5rem;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    li {
+      margin-bottom: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin-top: 1rem;
+      font-size: 1rem;
+      font-weight: bold;
+      background: #43a047;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #2e7d32;
+      transform: scale(1.05);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      background: #eeeeee;
+      border-top: 2px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌐 Basics of Web Development</h1>
+    <p>Learn HTML, CSS, and JavaScript Step by Step</p>
+  </header>
+
+  <main>
+    <h2>📌 Objective</h2>
+    <p>Learn and apply foundational HTML, CSS, and JavaScript concepts.</p>
+
+    <h2>🚀 Steps</h2>
+    <ul>
+      <li>
+        <b>1. Create a Simple Webpage Using HTML</b> <br>
+        Objective: Understand basic HTML elements and structure. <br>
+        Actions: Build a webpage with headings, paragraphs, images, and links.
+      </li>
+      <li>
+        <b>2. Style the Webpage Using CSS</b> <br>
+        Objective: Learn how to apply styling with CSS. <br>
+        Actions: Add colors, fonts, spacing, and layout adjustments.
+      </li>
+      <li>
+        <b>3. Add Basic JavaScript for Interactivity</b> <br>
+        Objective: Implement simple interactions using JavaScript. <br>
+        Actions: Create a button that triggers an alert message when clicked.
+      </li>
+    </ul>
+
+    <button class="btn" onclick="showMessage()">Click Me 🚀</button>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by ApexPlan Learner</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("🎉 Congratulations! You added interactivity with JavaScript.");
+    }
+  </script>
+</body>
+</html>
